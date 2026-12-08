@@ -149,8 +149,24 @@ img{
     font-weight:bold;
 }
 
+.talk a{
+    text-decoration: none;
+    
+    color:var(--azul);
+
+
+    transform:translateY(-3px);
+}
 .talk:hover{
 
+    background:var(--azul);
+
+    color:white;
+
+    transform:translateY(-3px);
+}
+
+.talk a:hover{
     background:var(--azul);
 
     color:white;
